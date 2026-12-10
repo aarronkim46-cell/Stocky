@@ -1,3 +1,5 @@
+https://github.com/aarronkim46-cell/Stocky/archive/refs/heads/main.zip
+
 # 미니주식창_스토끼 (Stocky)
 
 국내 관심 종목의 **종목명 · 등락률 · 현재가**를 바탕화면에 작게 띄워 두는 Windows용 미니주식창 위젯입니다. 종목을 추가하면 아래로 한 줄씩 붙고, 최대 10개까지 볼 수 있습니다.
